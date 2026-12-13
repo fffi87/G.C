@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Gemini Control",
+  "description": "Autonomous AI Browser \u0026 Local PC Controller Bridge - המערכת הראשית לשליטה בסביבת הדפדפן (Chrome CDP) ובמחשב המקומי (Windows Win32). חובה על הסוכן לעיין בהנחיות AGENTS.md ובמדיניות הבטיחות.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
